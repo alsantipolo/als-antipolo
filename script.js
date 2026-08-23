@@ -389,7 +389,11 @@ function loadSpecialHeader() {
                 <a href="index.html" class="brand">
 
                     <div class="brand-logo">
-                        <span>ALS</span>
+                        <span><img src="sdo-antipolo-logo.png"></span>
+                    </div>
+
+                    <div class="brand-logo">
+                        <span><img src="als_logo.png"></span>
                     </div>
 
                     <div class="brand-text">
