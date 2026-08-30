@@ -501,8 +501,15 @@ function loadSpecialFooter() {
                        class="brand footer-logo">
 
                         <div class="brand-logo">
-                            <span>ALS</span>
+                            <span><img src="sdo-antipolo-logo.png"></span>
                         </div>
+
+                        <div class="brand-logo">
+                            <span><img src="als_logo.png"></span>
+                        </div>
+
+
+
 
                         <div class="brand-text">
 
@@ -607,7 +614,7 @@ function loadSpecialFooter() {
                         <i class="fa-solid fa-envelope"></i>
 
                         <span>
-                            als.antipolo@example.com
+                            antipolo.als@deped.gov.ph
                         </span>
 
                     </div>
