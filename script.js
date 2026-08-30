@@ -437,7 +437,7 @@ function loadSpecialHeader() {
                         Announcements
                     </a>
 
-                    <a href="contact.html"
+                    <a href="#contact"
                        class="nav-link"
                        data-page="contact">
                         Contact Us

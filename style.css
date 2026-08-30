@@ -1603,3 +1603,28 @@ button {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+
+/* Organizational Chart Section */
+.org-chart-wrapper {
+    position: relative;
+    width: 100%;
+    height: 750px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.org-chart-wrapper iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Responsive adjustment for mobile devices */
+@media (max-width: 768px) {
+    .org-chart-wrapper {
+        height: 500px;
+    }
+}
