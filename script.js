@@ -443,6 +443,12 @@ function loadSpecialHeader() {
                         Contact Us
                     </a>
 
+                    <a href="organizational chart.html"
+                       class="nav-link"
+                       data-page="organizational chart">
+                        Organizational Chart
+                    </a>
+
                 </nav>
 
 
@@ -1007,3 +1013,6 @@ document.addEventListener(
 
     }
 );
+
+
+
