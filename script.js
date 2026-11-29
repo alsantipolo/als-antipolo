@@ -419,6 +419,12 @@ function loadSpecialHeader() {
                         About ALS
                     </a>
 
+                    <a href="dashboard.html"
+                       class="nav-link"
+                       data-page="dashboard">
+                        Dashboard
+                    </a>
+
                     <a href="programs.html"
                        class="nav-link"
                        data-page="programs">
@@ -828,6 +834,12 @@ function setActivePage() {
     ) {
 
         pageName = "about";
+
+    } else if (
+        currentPage === "dashboard.html"
+    ) {
+
+        pageName = "dashboard";
 
     } else if (
         currentPage === "programs.html"
