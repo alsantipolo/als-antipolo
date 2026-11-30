@@ -413,6 +413,13 @@ function loadSpecialHeader() {
                         Home
                     </a>
 
+                    
+                    <a href="issuances.html"
+                       class="nav-link"
+                       data-page="issuances">
+                        Issuances
+                    </a>
+
                     <a href="about.html"
                        class="nav-link"
                        data-page="about">
@@ -840,6 +847,12 @@ function setActivePage() {
     ) {
 
         pageName = "dashboard";
+    
+    } else if (
+        currentPage === "issuances.html"
+    ) {
+
+        pageName = "issuances";
 
     } else if (
         currentPage === "programs.html"
